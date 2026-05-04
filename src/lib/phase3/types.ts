@@ -17,6 +17,3 @@ export {
 
 /** 내부 파이프라인 스테퍼: 1차수집(0)~점수화(3), 4=전 단계 완료 표시 */
 export type Phase3WorkflowStepIndex = 0 | 1 | 2 | 3 | 4;
-
-/** 모달 탭 */
-export type Phase3ModalTabId = "basic" | "psi" | "products" | "reason";
